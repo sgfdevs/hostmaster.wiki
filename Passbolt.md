@@ -8,4 +8,13 @@ Passbolt web services are hosted on an AWS EC2 instance (ec2-3-15-211-121.us-eas
 
 ## Database Services
 
-Passbolt data is hosted in an AWS RDS instance (sgfdevs-h4g.chnw7hqqilq3.us-east-2.rds.amazonaws.com) that should only be accessible from other instances attached to the same Security Group. Daily backup snapshots are stored for 7 days. Credentials are stored in AWS H4G details in DEVS 1Password.
+Passbolt data is hosted in an AWS RDS instance (sgfdevs-h4g.chnw7hqqilq3.us-east-2.rds.amazonaws.com) that should only be accessible from other instances attached to the same Security Group. Daily backup snapshots are stored for 30 days. Credentials are stored in AWS H4G details in DEVS 1Password.
+
+## Recovery
+
+See [Passbolt Backup](https://help.passbolt.com/hosting/backup)
+
+* Database: Restore RDS snapshot and point a new Passbolt installation to the MySQL database.
+* Avatars: Restore images to `/var/www/passbolt/webroot/img/public`
+* Server Key: Restore files to `/var/www/passbolt/config/gpg` or restore key from DEVS 1Password (`gpg --export-secret-key -a "passbolt server" > private.key`)
+* App Config: Create new configure or restore config from DEVS 1Password (`cat /var/www/passbolt/config/passbolt.php`)
