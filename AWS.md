@@ -10,4 +10,4 @@ This account has a **Service Control Policy** (SCP) under **AWS Organizations** 
 
 # Hack 4 Good Account
 
-This account (979662945731) is used to host Passbolt (Hack 4 Good Project Credentials) via RDS/EC2 and several services related to Hack 4 Good projects. Root account credentials in DEVS 1Password. Avoid using the root account. Each user should create a separate IAM user account.
+This account (979662945731) is used to host Passbolt (Hack 4 Good Project Credentials) via RDS/EC2 and several services related to Hack 4 Good projects. Services are hosted in the Ohio Region (us-east-2). Root account credentials in DEVS 1Password. Avoid using the root account. Each user should create a separate IAM user account.
