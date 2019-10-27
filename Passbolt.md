@@ -4,7 +4,7 @@
 
 ## Web Services
 
-Passbolt web services are hosted on an AWS EC2 instance (ec2-3-15-211-121.us-east-2.compute.amazonaws.com) in the DEVS-H4G AWS account (979662945731). Daily backup snapshots of the EBS Volume are stored for 35 days.
+Passbolt web services are hosted on an AWS EC2 instance (ec2-3-15-211-121.us-east-2.compute.amazonaws.com) in the Ohio Region (us-east-2) of the DEVS-H4G AWS account (979662945731). Daily backup snapshots of the EBS Volume are stored for 35 days.
 
 The web server is mostly stateless, except for the initial Server Keys and user avatar images, meaning you can delete web server and build new web server without losing password data.
 
@@ -16,7 +16,7 @@ This server checks for software updates via HTTPS. This server sends outbound em
 
 ## Database Services
 
-Passbolt data is hosted on an AWS RDS instance (sgfdevs-h4g.chnw7hqqilq3.us-east-2.rds.amazonaws.com) in the DEVS-H4G AWS account (979662945731). 
+Passbolt data is hosted on an AWS RDS instance (sgfdevs-h4g.chnw7hqqilq3.us-east-2.rds.amazonaws.com) in the Ohio Region (us-east-2) of the DEVS-H4G AWS account (979662945731). 
 
 MySQL service should only be accessible from other instances attached to the same Security Group. Daily backup snapshots are stored for 31 days. Credentials are stored in AWS H4G details in DEVS 1Password.
 
