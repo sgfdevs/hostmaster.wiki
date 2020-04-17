@@ -28,3 +28,12 @@ See [Passbolt Backup](https://help.passbolt.com/hosting/backup)
 * Avatars: Restore images to `/var/www/passbolt/webroot/img/public`
 * Server Key: Restore files to `/var/www/passbolt/config/gpg` or restore key from DEVS 1Password (`cat /var/www/passbolt/config/gpg/serverkey_private.asc`)
 * App Config: Create new configure or restore config from DEVS 1Password (`cat /var/www/passbolt/config/passbolt.php`)
+
+## Troubleshooting
+
+04/16/2020 - Server was not responding. Restarted Nginx to resolve issue.
+
+```
+ssh admin@passbolt.sgf.dev
+sudo /etc/init.d/nginx restart
+```
