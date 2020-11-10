@@ -21,7 +21,7 @@ This server sends outbound email through AWS SES.
 
 ## Database Services
 
-Passbolt data is hosted in a MySQL (MariaDB) server on the same EC2 instance that hosts the web service. Daily backup snapshots are stored for 31 days (/var/lib/mysql-backup/). Root and Passbolt User Credentials are stored in AWS H4G details in DEVS 1Password.
+Passbolt data is hosted in a MySQL (MariaDB) server on the same EC2 instance that hosts the web service. Daily backup snapshots are stored for 6 months (/var/lib/mysql-backup/). Root and Passbolt User Credentials are stored in AWS H4G details in DEVS 1Password.
 
 ## OS Updates
 
@@ -39,7 +39,7 @@ This server is not configured to perform automatic updates. Follow these steps t
 
 See [Passbolt Backup](https://help.passbolt.com/hosting/backup)
 
-* Database: Restore RDS snapshot and point a new Passbolt installation to the MySQL database.
+* Database: Restore MySQL data from daily MySQL dump files (`/var/lib/mysql-backup/`).
 * Avatars: Restore images to `/var/www/passbolt/webroot/img/public`
 * Server Key: Restore files to `/var/www/passbolt/config/gpg` or restore key from DEVS 1Password (`cat /var/www/passbolt/config/gpg/serverkey_private.asc`)
 * App Config: Create new configure or restore config from DEVS 1Password (`cat /var/www/passbolt/config/passbolt.php`)
